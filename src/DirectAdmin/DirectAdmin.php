@@ -106,6 +106,7 @@ class DirectAdmin
         $this->connection = new Client([
             'base_uri' => $this->baseUrl,
             'auth' => [$username, $password],
+            'decode_content' => 'gzip',
         ]);
     }
 
